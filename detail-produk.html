@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="RumahRasa - katalog produk UMKM dan produk lokal Indonesia"><title>Detail Produk | RumahRasa</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header><div class="container nav">
+<a class="brand" href="index.html">RUMAH<span>RASA.</span></a>
+<button class="menu-toggle" aria-label="Buka menu" onclick="toggleMenu()">☰</button>
+<nav class="navlinks" id="navlinks">
+<a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang Kami</a><a href="artikel.html">Artikel</a><a href="kontak.html">Kontak</a>
+<a class="cart-pill" href="kontak.html#pesan">Keranjang <span id="cart-count">0</span></a>
+</nav></div></header>
+
+
+<main><section class="page-hero"><div class="container"><span class="eyebrow">Detail produk</span><h1 class="page-title">Kopi Arabika Gayo</h1><p>Kenali lebih dekat produk pilihan dari mitra UMKM RumahRasa.</p></div></section>
+<section class="section"><div class="container product-detail"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1000&q=85" alt="Kopi Arabika Gayo"><div><span class="tag">Makanan • Buatan Rumahan</span><h2 class="page-title">Kopi Arabika Gayo</h2><p class="price" style="font-size:1.6rem">Rp85.000</p><p class="muted">Kopi khas dataran tinggi Gayo, Aceh, yang dikenal dengan aroma dan karakter rasanya. Produk ini mewakili kekayaan kopi Nusantara dan hasil kerja petani lokal.</p><p><strong>Keunggulan produk:</strong></p><ul><li>Berasal dari kawasan dataran tinggi Gayo, Aceh.</li><li>Cocok diseduh sebagai kopi harian maupun sajian khas.</li><li>Mendukung hasil tani dan usaha kopi lokal.</li></ul><div class="qty"><button onclick="changeQty(-1)">−</button><span id="qty">1</span><button onclick="changeQty(1)">+</button></div><button class="btn" onclick="addDetail()">Tambah ke keranjang</button> <a class="btn btn-outline" href="kontak.html#pesan">Pesan sekarang</a><p class="muted" style="font-size:.85rem">*Harga dan produk pada website ini merupakan contoh untuk simulasi tugas.</p></div></div></section></main>
+<script>
+let quantity=1;function changeQty(n){quantity=Math.max(1,quantity+n);document.getElementById('qty').textContent=quantity}
+function addDetail(){for(let i=0;i<quantity;i++)addToCart('Kopi Arabika Gayo',85000)}
+</script>
+
+<footer><div class="container"><div class="footer-grid">
+<div><a class="brand" href="index.html" style="color:white">RUMAH<span>RASA.</span></a><p>Merayakan rasa, karya, dan cerita dari UMKM lokal Indonesia. Belanja produk lokal, dukung usaha sekitar.</p></div>
+<div><h3>Jelajahi</h3><a href="produk.html">Katalog Produk</a><a href="tentang.html">Tentang Kami</a><a href="artikel.html">Cerita Lokal</a></div>
+<div><h3>Hubungi Kami</h3><p>✉ halo@rumahrasa.id</p><p>☎ 0812-3456-7890</p><p>📍 Banda Aceh, Indonesia</p></div>
+</div><div class="copyright"><span>© 2026 RumahRasa. Semua hak dilindungi.</span><span>Dibuat untuk mendukung UMKM lokal Indonesia.</span></div></div></footer>
+
+<script src="script.js"></script></body></html>
